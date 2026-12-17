@@ -1,0 +1,15 @@
+.gitignore
+  h_e1105855d07731 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "df35e5afd7a86b98dbbfadea0dc70999484d6ef8",
+  "prompts": {},
+  "logical_commit_id": "df35e5afd7a86b98dbbfadea0dc70999484d6ef8",
+  "humans": {
+    "h_e1105855d07731": {
+      "author": "mazhenle <mazhenle@joyy.com>"
+    }
+  }
+}
