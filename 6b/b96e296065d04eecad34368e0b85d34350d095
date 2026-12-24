@@ -1,0 +1,51 @@
+交易订单模块/订单履约设计方案.md
+  s_cb4fa3bb1a28d0::t_f4101b7f914a45 1,3,28-29,33,36-37
+运营营销模块/README.md
+  s_cb4fa3bb1a28d0::t_f4101b7f914a45 1-18
+商品模块/README.md
+  s_cb4fa3bb1a28d0::t_f5f3c97a63127a 1-10,12-13
+  s_cb4fa3bb1a28d0::t_5856f8d2dfc8e9 11
+登录权限模块/README.md
+  s_cb4fa3bb1a28d0::t_f5f3c97a63127a 1-12
+支付退款模块/模拟支付设计方案.md
+  s_cb4fa3bb1a28d0::t_f4101b7f914a45 1-35
+项目总览/README.md
+  s_cb4fa3bb1a28d0::t_f5f3c97a63127a 1-11
+README.md
+  s_cb4fa3bb1a28d0::t_f4101b7f914a45 10-12,15-16
+  s_cb4fa3bb1a28d0::t_f5f3c97a63127a 1-9,13,17-20
+  s_cb4fa3bb1a28d0::t_f6a8f2ea99982a 14
+交易订单模块/README.md
+  s_cb4fa3bb1a28d0::t_f4101b7f914a45 3,9,17
+  s_cb4fa3bb1a28d0::t_f6a8f2ea99982a 5,7-8
+  s_cb4fa3bb1a28d0::t_f5f3c97a63127a 1-2,4,6,10-16,18-19
+支付退款模块/README.md
+  s_cb4fa3bb1a28d0::t_f4101b7f914a45 1-21
+交易订单模块/交易链路实施计划.md
+  s_cb4fa3bb1a28d0::t_14ec812eec7348 31
+商品模块/商品模块设计方案.md
+  s_cb4fa3bb1a28d0::t_c68bf740e0663a 7,9,194,315
+登录权限模块/登录鉴权模块设计方案.md
+  s_cb4fa3bb1a28d0::t_30803b78956276 11
+项目总览/商城与运营管理后台-项目设计方案.md
+  s_cb4fa3bb1a28d0::t_23d38c364b8442 226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6bb96e296065d04eecad34368e0b85d34350d095",
+  "prompts": {},
+  "logical_commit_id": "6bb96e296065d04eecad34368e0b85d34350d095",
+  "sessions": {
+    "s_cb4fa3bb1a28d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ca0-94c7-7f32-9a10-c65b38b1ddb2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "mazhenle <mazhenle@joyy.com>",
+      "total_additions": 220,
+      "total_deletions": 41
+    }
+  }
+}
